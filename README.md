@@ -11,8 +11,8 @@ My lifelong technical goal is to build a fully automated symphony orchestra: win
 - **Playback coordination:** Python
 
 ## Code samples
-- [repo-name](https://github.com/yourusername/repo-name): homing routine for the robotic hands
-- [repo-name](https://github.com/yourusername/repo-name): communication with the piano's integrated sensors
+- [homing-sim](https://github.com/yourusername/repo-name): homing routine for the robotic hands
+- [midi-val](https://github.com/yourusername/repo-name): communication with the piano's integrated sensors
 
 ## Links
 - [Engineering portfolio](https://sites.google.com/view/kvseng/home)
