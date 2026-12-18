@@ -1,4 +1,5 @@
 # Arca Kavas
+I solve problems for people.
 
 I study mechanical engineering at the University of Waterloo. I’m interested in tooling, automation and motion control.
 
