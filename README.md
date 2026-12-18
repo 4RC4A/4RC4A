@@ -8,8 +8,8 @@ I've defined an automated piano to be a practical starting point. Below are some
 I do most of my mechanical design in SolidWorks/Inventor, and use Arduino C++ for servo/stepper controls and Python for system coordination.
 
 ## Code samples
-- [homing-sim](https://github.com/yourusername/repo-name): homing routine for the robotic hands
-- [midi-val](https://github.com/yourusername/repo-name): communication with the piano's integrated sensors
+- [homing-sim](https://github.com/4RC4A/homing-simulator): homing routine for the robotic hands
+- [midi-val](https://github.com/4RC4A/midi-validator): communication with the piano's integrated sensors
 
 ## Links
 - [Engineering portfolio](https://sites.google.com/view/kvseng/home)
